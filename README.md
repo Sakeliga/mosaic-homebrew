@@ -38,6 +38,36 @@ brew tap mosaik/tap https://github.com/Sakeliga/mosaic-homebrew && brew trust --
 
 Run `mosaik --help` for commands or `mosaik guide` for instructions for an agent.
 
+## Commands and agent skills
+
+After signing in, `mosaik` fetches and caches commands for your organisation on
+first use:
+
+```sh
+mosaik aci --help          # list commands (fetched and cached per environment)
+mosaik aci --refresh       # force-refresh the cached command contract
+mosaik aci guide           # discover what the current release offers
+mosaik guide               # print agent instructions
+```
+
+Install or check Mosaic's agent skills:
+
+```sh
+mosaik skills list                                     # list available skills
+mosaik skills install                                  # install all to ~/.claude/skills
+mosaik skills install --target codex --scope project   # install to .agents/skills in this project
+mosaik skills status                                   # check installed skills against the server
+```
+
+Use `--target claude` (default), `--target codex`, or `--target agents`;
+`--scope user` (default), `--scope project`, or `--dir <path>`; and `--dry-run`
+to preview changes. Add `--org "<name>"` to target a specific organisation
+without changing the active one.
+
+From release `3.0.0`, ACI commands are fetched after sign-in rather than
+bundled in the binary, `mosaik skills` is included, and the legacy `mosaik api`
+command has been removed.
+
 ## Other platforms
 
 On a system without a binary (Alpine and other musl-based Linux, a 32-bit
@@ -47,7 +77,7 @@ file with your own Node 24. Each release from 2.1.0 includes
 [Verify a download yourself](#verify-a-download-yourself), then run:
 
 ```sh
-node mosaik-2.1.0.cjs --version
+node mosaik-3.0.0.cjs --version
 ```
 
 Native Windows is not supported; use Linux through WSL, where the Homebrew
@@ -84,7 +114,7 @@ commit for that version. Replace the three example values below. Run the
 commands in a new directory:
 
 ```sh
-version=2.1.0
+version=3.0.0
 platform=linux-x64
 expected_sha256=REPLACE_WITH_THE_REVIEWED_FORMULA_SHA256
 asset="mosaik-$version-$platform.tar.gz"

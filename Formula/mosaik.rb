@@ -1,28 +1,28 @@
 class Mosaik < Formula
   desc "Sign in to Mosaik and use its products from a terminal or agent"
   homepage "https://auth.mosaikhq.app"
-  version "2.2.0"
+  version "3.0.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v2.2.0/mosaik-2.2.0-darwin-arm64.tar.gz"
-      sha256 "7bcd12d6a68dd456faf06c503e09b831d5c2330a4bac2dd2c4708470ecb28789"
+      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v3.0.0/mosaik-3.0.0-darwin-arm64.tar.gz"
+      sha256 "0d58fe0089f85f2cbce1d986d9bae27ef5d9ee2a5681a149a303346301411720"
     end
     on_intel do
-      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v2.2.0/mosaik-2.2.0-darwin-x64.tar.gz"
-      sha256 "d2b12d259c51f2047525cb759a5faa2039d78751e3852967d004249575a2a075"
+      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v3.0.0/mosaik-3.0.0-darwin-x64.tar.gz"
+      sha256 "00b14fe2ffe4802d065373c9867cf91244513e5f5ae9e4a56af18027da2a89fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v2.2.0/mosaik-2.2.0-linux-arm64.tar.gz"
-      sha256 "0530888571f0944220bbbcf6cb7bf4220b996ba17d8ceb12386777d455f627e8"
+      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v3.0.0/mosaik-3.0.0-linux-arm64.tar.gz"
+      sha256 "25ad1547f883da085252320b63b254629445c76e3ea4a8919bca2ba20c6ecb13"
     end
     on_intel do
-      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v2.2.0/mosaik-2.2.0-linux-x64.tar.gz"
-      sha256 "1fc32ac19d8b51a48bfb9a7b43f474781caf12c55af337c9b2d1bb1c05d43ee8"
+      url "https://github.com/Sakeliga/mosaic-homebrew/releases/download/mosaik-v3.0.0/mosaik-3.0.0-linux-x64.tar.gz"
+      sha256 "afa358f43f513462e87b319baf4f51a17cf9bc0ee5e2730a6cfc96bd92eb5280"
     end
   end
 
